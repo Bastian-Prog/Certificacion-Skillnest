@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/estylo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Yusei+Magic&display=swap" rel="stylesheet">
+    <title>AdoptaTuÁrbol</title>
+</head>
+<body>
+
+<header>
+
+        <p class="p1">Tu plataforma favorita de adopción de árboles</p>
+
+    <section class="seccion1">
+
+        <h1><span class="adop">Adopta</span><span class="tu">Tu</span><span class="arbol">Árbol</span></h1>
+
+        <div class="div1">
+            <button class="boton1">Adoptar</button>
+            <button class="boton2" id="boton2">Donar</button>
+        </div>
+
+    </section>
+<!-- Esta es la línea está despues del titulo y los botones -->
+                         <div class="raya"></div>
+
+</header>
+
+    <main>
+    <section class="hyselect">
+
+        <h2>Mostrando: <span id="texto-cambio">Todos los Árboles</span></h2>  
+            
+        <select name="select" id="select">
+            <option value="Todos los Árboles">Todos los Árboles</option>
+            <option value="Árboles frutales">Árboles Frutales</option>
+        </select>
+
+    </section>
+<!-- Aqui comienza el contenedor principal donde van las 4 cajas centrales
+ con su respectiva información -->
+<div class="contenedor">
+
+    <div>
+
+        <article class="cajas">   
+
+                <img src="IMG/alamo.jpg" alt="imagen-alamo">
+
+            <div class="texto-caja">
+                <h2>Álamo</h2>
+                <p>Árbol caducifolio de hojas anchas y con  largos pecíolos.</p>
+            </div>
+
+                <button id="adoptar1">Adoptar</button>
+
+        </article>
+
+         <article class="cajas">
+
+                <img src="IMG/pino.jpg" alt="imagen-pino">
+
+            <div class="texto-caja">
+                <h2>Pino</h2>
+                <p>Árbol de la familia de los abietáceas, de tronco elevado, recto.</p>
+            </div>
+
+                <button id="adoptar2">Adoptar</button>
+        </article>
+
+
+    </div> 
+
+    <div>
+        <article class="cajas">
+
+                <img src="IMG/fresno.jpg" alt="imagen-fresno">
+
+            <div class="texto-caja">
+                <h2>Fresno</h2>
+                <p>Árbol con tronco recto y cilíndrico, con  amplia copa.</p>
+            </div>
+
+                <button id="adoptar3">Adoptar</button>
+
+        </article>
+
+        <article class="cajas">
+
+            <img src="IMG/jacaranda.jpg" alt="imagen-jacaranda">
+
+            <div class="texto-caja">
+                <h2>Jacaranda</h2>
+                <p>Árbol de copa extendida y redondeada con flores.</p>
+            </div>
+
+            <button id="adoptar4">Adoptar</button>
+
+        </article>
+
+    </div>
+
+</div>
+
+    </main>
+<!--Aqui comienza el footer con toda la información importante
+ y para poder suscribirse con su correo-->
+<footer>
+   
+     <div>
+        <h2>Contáctanos</h2>            
+        <p> Av. Principal #123</p>
+        <p>Ciudad Palma, 10000</p>
+        <p>Chile</p>
+    </div>
+                
+    <div>
+        <p>Inicio</p>
+        <p>Sobre nosotros</p>
+        <p>Adopta un Árbol</p>
+    </div>
+
+    <div>
+        <p>Contacto</p>
+        <p>Patrocinadores</p>
+        <p>Proyectos</p>
+    </div>
+
+
+    <div class="suscribete">
+        <h2>Suscríbete</h2>
+
+            <div class="juntos">
+                <input type="text" name="buscar" id="buscar" placeholder="usuario@correo.com">
+                <button class="btn-buscar">Buscar</button>
+            </div>
+
+    </div>
+
+    
+</footer>
+
+    <script src="JavaScript/script.js"></script>
+
+</body>
+</html>
